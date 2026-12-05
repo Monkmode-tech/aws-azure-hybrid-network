@@ -84,7 +84,7 @@ Details: [architecture](docs/architecture.md) · [IP plan](docs/ip-plan.md) · [
 
 ## Results
 
-> From a live deployment; raw reports in [`docs/evidence`](docs/evidence).
+> Status: Built and tested in Continuous integration (CI); live deployment and measurements in progress.
 
 | Check | Result |
 |-------|--------|
