@@ -6,20 +6,6 @@
 ![Azure](https://img.shields.io/badge/Azure-VPN%20Gateway-0078D4?logo=microsoftazure)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-**AWS services used**
-
-<table>
-  <tr>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/vpc.svg" width="40" height="40" alt="VPC"><br><sub>VPC</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/site-to-site-vpn.svg" width="40" height="40" alt="Site-to-Site VPN"><br><sub>Site-to-Site VPN</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/ec2.svg" width="40" height="40" alt="EC2"><br><sub>EC2</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/kms.svg" width="40" height="40" alt="KMS"><br><sub>KMS</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/iam.svg" width="40" height="40" alt="IAM"><br><sub>IAM</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/cloudwatch.svg" width="40" height="40" alt="CloudWatch"><br><sub>CloudWatch</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/sns.svg" width="40" height="40" alt="SNS"><br><sub>SNS</sub></td>
-  </tr>
-</table>
-
 **Roles this project supports:** Cloud Architect · Cloud Engineer · Cloud Network Engineer · Solutions Architect
 
 ## In plain terms (2-minute read)
