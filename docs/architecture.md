@@ -1,5 +1,11 @@
 # Architecture
 
+![AWS to Azure hybrid network architecture](images/architecture.drawio.svg)
+
+The diagram is an editable draw.io file: open `docs/images/architecture.drawio.svg` in diagrams.net or the VS Code Draw.io extension.
+
+## Detailed network flow
+
 ```mermaid
 flowchart LR
     subgraph aws["AWS us-east-2 - VPC 172.16.32.0/21 (no internet gateway)"]

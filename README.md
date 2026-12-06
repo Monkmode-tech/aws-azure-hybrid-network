@@ -82,17 +82,7 @@ Terraform deploys both clouds from one root module:
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    subgraph aws["AWS VPC 172.16.32.0/21 - no internet gateway"]
-        vmA["EC2 test VM<br/>private IP only"] --> vgw["Virtual private gateway<br/>ASN 64512"]
-    end
-    subgraph az["Azure VNet 172.16.40.0/21"]
-        gw["VPN gateway VpnGw1AZ<br/>ASN 65000"] --> nsg["NSG: AWS range only"] --> vmZ["Ubuntu test VM<br/>private IP only"]
-    end
-    vgw <== "Tunnel 1 IPsec + BGP" ==> gw
-    vgw <== "Tunnel 2 IPsec + BGP" ==> gw
-```
+![AWS to Azure hybrid network architecture](docs/images/architecture.drawio.svg)
 
 Details: [architecture](docs/architecture.md) · [IP plan](docs/ip-plan.md) · [runbook](docs/runbook.md) · [cost](docs/cost.md) · [ADRs](docs/adr)
 
